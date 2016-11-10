@@ -10,3 +10,8 @@ The math questions are small equations, 3 addition, 1 subtraction, 1 multiplicat
 
 ## The english
 The English questions are a series of sentances, such as "Hello, my name is Jack, what is _____ name?". The user will have two available options, such as "your" or "you're", they will need to select the correct one. 
+
+## The science
+The Science questions are of the same style as the English ones. A question, presented with two options, pick the write one to pass. The questions are simple and spread out from multiple fields. 
+
+
